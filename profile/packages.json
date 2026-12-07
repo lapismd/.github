@@ -30,6 +30,7 @@
     "@lapis-notes/transcripts",
     "@lapis-notes/wordcount"
   ],
+  "lapis-plugin-contacts": ["@lapis-notes/lapis-plugin-contacts"],
   "lapis-plugin-docs": ["@lapis-notes/lapis-plugin-docs"],
   "lapis-plugin-notebook": ["@lapis-notes/lapis-plugin-notebook"],
   "lapis-plugin-tasks": ["@lapis-notes/lapis-plugin-tasks"],
