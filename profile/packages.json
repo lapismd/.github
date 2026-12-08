@@ -34,6 +34,7 @@
   "lapis-plugin-docs": ["@lapis-notes/lapis-plugin-docs"],
   "lapis-plugin-notebook": ["@lapis-notes/lapis-plugin-notebook"],
   "lapis-plugin-tasks": ["@lapis-notes/lapis-plugin-tasks"],
+  "lapis-plugin-workflows": ["@lapis-notes/lapis-plugin-workflows"],
   "lapis-terminal": ["@lapismd/terminal"],
   "mira-mde": [
     "@lapismd/mira",
